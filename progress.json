@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T12:04:34.673Z",
+  "generated_at": "2026-12-27T14:18:25.725Z",
   "items": {
     "lab:9": {
       "kind": "lab",
@@ -26,6 +26,17 @@
       "last_pushed_at": "2026-12-27T12:04:34.035Z",
       "language": "python",
       "lines": 11
+    },
+    "math:10": {
+      "kind": "math",
+      "id": "10",
+      "title": "Matrix Multiplication",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/math-problems/10",
+      "path": "math/0010-matrix-multiplication",
+      "first_solved_at": "2026-12-27T14:18:25.011Z",
+      "last_pushed_at": "2026-12-27T14:18:25.011Z"
     }
   }
 }
